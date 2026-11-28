@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ua.triton.team",
+      "sha256_cert_fingerprints": ["F2:09:8B:C2:4C:3D:37:79:C5:F3:0F:51:E3:1A:A1:39:23:73:CA:7F:0E:1E:B1:DB:9B:8A:EC:73:D2:F6:AC:52"]
+    }
+  }
+]
